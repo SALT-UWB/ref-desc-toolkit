@@ -1,0 +1,17 @@
+[package]
+name = "extractor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5.9", features = ["derive"] }
+env_logger = "0.11.3"
+log = "0.4.22"
+spgf_lib = { path = "../../../../SPGFparser/spgf_lib" }
+ref_desc_lib = { path = "../ref_desc_lib" }
+itertools = "0.13.0"
+rayon = "1.10.0"
+serde_json = "1.0.120"
+dur = "0.5.3"
+serde = { version = "1.0.210", features = ["derive"] }
+clap-stdin = "0.6.0"
